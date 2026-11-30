@@ -17,7 +17,7 @@ I’m a PhD student at the <a href="https://www.washington.edu/">University of W
 
 Before this, I was a post-baccalaureate scholar in <a href="https://research.fredhutch.org/berger/en.html">Alice Berger’s lab</a> at the Fred Hutch Cancer Center, where I studied RIT1-driven lung cancer with single-cell and epigenomic methods. I did my undergraduate degree in mechanical engineering at <a href="https://www.iitk.ac.in/">IIT Kanpur</a>, where an interest in gene editing and genomics pulled me toward the biosciences. There, I worked with <a href="https://www.iitk.ac.in/bsbe/index.php/hamim-zafar">Hamim Zafar</a> on single-cell data analysis and benchmarking.
 
-Away from the lab, I’m learning guitar (slowly, one chord at a time), trying out a new sport, and doing science outreach. More on all of that in [Off the Bench]({{ '/off-the-bench/' | relative_url }}).
+Away from the lab, I’m learning guitar, trying out a new sport, and doing science outreach. More on all of that in [Off the Bench]({{ '/off-the-bench/' | relative_url }}).
 
 ## Recent
 
