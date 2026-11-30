@@ -25,7 +25,7 @@ Away from the lab, I’m learning guitar, trying out a new sport, and doing scie
 {% if feed.size > 0 %}
 <ul class="recent">
 {% for item in feed limit: 6 %}
-  <li><span class="d">{{ item.date | date: "%b %-d, %Y" }}</span>
+  <li><span class="d">{{ item.date | date: "%B %Y" }}</span>
   <span>
   {% if item.collection == "papers" %}<span class="tag">Paper</span><a href="{{ item.url | relative_url }}">{{ item.title }}</a>
   {% elsif item.collection == "songs" %}<span class="tag">Guitar</span><a href="{{ item.youtube }}">{{ item.title }}</a>

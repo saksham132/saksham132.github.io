@@ -24,7 +24,7 @@ A short summary of one paper I read each week.
 {% if papers.size > 0 %}
 <ul class="recent">
 {% for p in papers %}
-  <li><span class="d">{{ p.date | date: "%b %-d, %Y" }}</span><span><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.journal %} <span class="muted">· {{ p.journal }}</span>{% endif %}</span></li>
+  <li><span class="d">{{ p.date | date: "%B %Y" }}</span><span><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.journal %} <span class="muted">· {{ p.journal }}</span>{% endif %}</span></li>
 {% endfor %}
 </ul>
 {% else %}

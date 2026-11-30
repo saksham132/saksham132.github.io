@@ -7,12 +7,13 @@ permalink: /off-the-bench/
 
 ## Teaching and Service {#teaching}
 
-I care about widening who gets to do science, especially for students from communities that are underrepresented in it.
+I deeply care about widening who gets to do science, and engage with underserved communities to raise awareness about biomedical advances relevant to health and disease prevention.
 
-- **Sunday Science, Seattle Public Library (May 2026).** A public science outreach event.
-- **Genome Sciences Retreat, University of Washington (Sept 2026).** Helped organize the department retreat.
-- **Rural teaching, IIT Kanpur (2019 – 2020).** Through the National Service Scheme I coordinated an effort to enroll students in the Navodaya teaching program in nearby villages, with a focus on girls in STEM. I helped design a curriculum and taught weekly math and science classes to about 60 students.
-- **Openscapes Champions Program, Fred Hutch (2023).** Workshops on open, reproducible data science. I used these practices to run lab inventory and day-to-day tasks with GitHub issues.
+<ul class="dated">
+  <li><span class="d">July 2026</span><span><b>Genome Hackers</b> (<a href="https://sites.uw.edu/cogsuw/genome-hackers/about-genome-hackers/">link</a>). An annual camp that teaches genetics and coding topics to high school students, where I volunteered to give a lecture on phylogeny.</span></li>
+  <li><span class="d">May 2026</span><span><b>Sunday Science, Seattle Public Library.</b> A public science outreach event where I engaged with local communities and children, demonstrating small genetics experiments and teaching various topics to get them excited about biosciences.</span></li>
+  <li><span class="d">Aug 2019 – Mar 2020</span><span><b>Rural teaching, IIT Kanpur.</b> Through the <a href="https://www.iitk.ac.in/nss/index.html">National Service Scheme</a> at IIT Kanpur, I coordinated an effort to enroll students in weekly STEM classes in nearby villages. I helped design the curriculum and taught math and science to a class of about 60 students.</span></li>
+</ul>
 
 ## Photography {#photography}
 
@@ -24,7 +25,7 @@ I’m trying to get into photography. A new photo each week.
 {% for p in photos %}
   <figure>
     <img src="{{ p.image | relative_url }}" alt="{{ p.alt | default: p.title }}" loading="lazy">
-    <figcaption><b>{{ p.title }}</b>{% if p.place %} · {{ p.place }}{% endif %}<br>{{ p.date | date: "%b %-d, %Y" }}</figcaption>
+    <figcaption><b>{{ p.title }}</b>{% if p.place %} · {{ p.place }}{% endif %}<br>{{ p.date | date: "%B %Y" }}</figcaption>
   </figure>
 {% endfor %}
 </div>
@@ -39,7 +40,7 @@ I’m learning guitar and posting a short video of a new song each week.
 {% assign songs = site.songs | sort: "date" | reverse %}
 {% if songs.size > 0 %}
 {% for s in songs %}
-<div class="song"><span class="d">{{ s.date | date: "%b %-d, %Y" }}</span><span><a href="{{ s.youtube }}">{{ s.title }}</a>{% if s.artist %} <span class="muted">· {{ s.artist }}</span>{% endif %}{% if s.note %}<br><span class="muted">{{ s.note }}</span>{% endif %}</span></div>
+<div class="song"><span class="d">{{ s.date | date: "%B %Y" }}</span><span><a href="{{ s.youtube }}">{{ s.title }}</a>{% if s.artist %} <span class="muted">· {{ s.artist }}</span>{% endif %}{% if s.note %}<br><span class="muted">{{ s.note }}</span>{% endif %}</span></div>
 {% endfor %}
 {% else %}
 <p class="empty">The first song is coming soon.</p>

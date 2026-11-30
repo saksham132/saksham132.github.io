@@ -66,3 +66,8 @@ nav{margin-left:auto}
 li .links{display:inline;margin-left:.3em}
 li .links a{font-size:.88rem;margin-right:10px}
 .t{font-weight:600}
+
+ul.dated{list-style:none;padding:0}
+ul.dated li{display:flex;gap:16px;margin-bottom:.8em}
+ul.dated .d{color:var(--muted);font-size:.9rem;min-width:9.2em;flex:none;padding-top:.1em}
+@media(max-width:600px){ul.dated li{flex-direction:column;gap:0}}
