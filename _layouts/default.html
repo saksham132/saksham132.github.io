@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <header class="site"><div class="wrap">
+  <header class="site{% if page.home %} home{% endif %}"><div class="wrap">
     {% unless page.home %}<a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endunless %}
     <nav>
       {% for item in site.nav %}

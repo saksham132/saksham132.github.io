@@ -13,11 +13,11 @@ home: true
   </div>
 </div>
 
-I’m a PhD student in the Shendure Lab at the University of Washington in Seattle. I work on genome editing and RNA biology, mixing wet-lab molecular biology (CRISPR, prime editing, RNA aptamers) with computational work on sequencing data. I started in the lab in April 2025 and joined the <a href="https://www.gs.washington.edu/">Genome Sciences</a> program that September.
+I’m a PhD student at the <a href="https://www.washington.edu/">University of Washington</a>, advised by <a href="https://www.gs.washington.edu/about/directory/faculty/jay-shendure/">Dr. Jay Shendure</a>. My work broadly focuses on developing CRISPR perturbation methods to investigate regulatory genome biology. I joined the <a href="https://www.gs.washington.edu/">Genome Sciences</a> program in September 2025 and rotated in the labs of <a href="https://research.fredhutch.org/setty/en.html">Manu Setty</a> and <a href="https://www.pinglay-lab.com/science">Sudarshan Pinglay</a>.
 
-I did my undergraduate degree in mechanical engineering at IIT Kanpur, where an interest in cells and genomics pulled me toward biology. After that I spent two years as a post-baccalaureate scholar in Alice Berger’s lab at the Fred Hutch Cancer Center, studying RIT1-driven lung cancer with single-cell and epigenomic methods. That is where I learned to do both the experiments and the analysis, and I’ve wanted to do both ever since.
+Before this, I was a post-baccalaureate scholar in <a href="https://research.fredhutch.org/berger/en.html">Alice Berger’s lab</a> at the Fred Hutch Cancer Center, where I studied RIT1-driven lung cancer with single-cell and epigenomic methods. I did my undergraduate degree in mechanical engineering at <a href="https://www.iitk.ac.in/">IIT Kanpur</a>, where an interest in gene editing and genomics pulled me toward the biosciences. There, I worked with <a href="https://www.iitk.ac.in/bsbe/index.php/hamim-zafar">Hamim Zafar</a> on single-cell data analysis and benchmarking.
 
-Away from the lab, I’m learning guitar, taking photographs, and trying to be a better teacher and mentor. See [Off the Bench]({{ '/off-the-bench/' | relative_url }}).
+Away from the lab, I’m learning guitar (slowly, one chord at a time), trying out a new sport, and doing science outreach. More on all of that in [Off the Bench]({{ '/off-the-bench/' | relative_url }}).
 
 ## Recent
 

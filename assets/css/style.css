@@ -60,3 +60,4 @@ footer.site a{margin-right:14px}
 .jump{color:var(--muted);font-size:.92rem;margin-bottom:0}
 @media(max-width:600px){.intro{align-items:flex-start}}
 .intro{margin-bottom:1.6em}
+header.site.home .wrap{justify-content:flex-end}
