@@ -7,12 +7,12 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <header class="site"><div class="wrap">
-    {% unless page.home %}<a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endunless %}
+    <a class="brand{% if page.home %} brand-hidden{% endif %}" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav>
       {%- comment -%} Every page with a nav_order in its front matter appears here, sorted by that number. {%- endcomment -%}
       {%- assign nav_pages = site.pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
