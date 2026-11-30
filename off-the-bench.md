@@ -49,4 +49,4 @@ I’m learning guitar and posting a short video of a new song each week.
 
 I like solving puzzles on <a href="https://www.kurchanpuzzles.com/">Kurchan Puzzles</a>, which has interesting puzzles and a new set of about 10 every day.
 
-June 2023 – During my undergrad, I wrote an article about my switch from mechanical engineering to bioscience, titled <span class="t">From Gears to Genes – My Unconventional Journey</span>, for the “As We Leave” series in <a href="https://voxiitk.com/as-we-leave-2023-12/">Vox Populi</a>, IIT Kanpur’s student journal. <span class="links"><a href="{{ '/assets/docs/Gupta_From_Gears_to_Genes_Vox_Populi.pdf' | relative_url }}">PDF</a></span>
+{% include dated-list.html items=site.data.writing %}

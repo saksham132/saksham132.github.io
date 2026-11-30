@@ -1,0 +1,7 @@
+# Proposals listed on the Research page, newest first.
+# Fields: date (any text), title (optional), url (optional, links the title), text (HTML allowed).
+- date: December 2025
+  title: Genomic reconstruction of immune diversity to guide cheetah conservation
+  url: "/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf"
+  text: >-
+    A proposal I wrote for cheetah conservation as one of my class projects. It proposes using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs.
