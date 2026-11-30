@@ -1,0 +1,43 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+---
+<div class="notfound">
+  <h1>404</h1>
+  <p>That page isn’t here. It may have moved, or the link may be wrong.</p>
+  <p><a href="{{ '/' | relative_url }}">Back to the home page</a></p>
+
+  <figure id="painting" hidden>
+    <img id="painting-img" alt="">
+    <figcaption id="painting-credit"></figcaption>
+  </figure>
+</div>
+
+<script>
+(function () {
+  var paintings = {{ site.data.paintings | jsonify }};
+  var base = {{ '/assets/img/weeks/' | relative_url | jsonify }};
+  var fig = document.getElementById('painting');
+  var img = document.getElementById('painting-img');
+  var credit = document.getElementById('painting-credit');
+  // Shuffle, then try paintings in turn until one loads (a missing file is simply skipped).
+  var order = paintings.slice().sort(function () { return Math.random() - 0.5; });
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function next() {
+    var p = order.shift();
+    if (!p) { fig.hidden = true; return; }
+    img.onerror = next;
+    img.onload = function () {
+      credit.innerHTML = 'Edwin Lord Weeks (1849–1903), <i>' + esc(p.title) + '</i>' +
+        [p.year, p.collection].filter(Boolean).map(function (s) { return ', ' + esc(s); }).join('') +
+        '. Public domain.' +
+        (p.source_name ? ' Image: ' + (p.source ? '<a href="' + p.source + '">' + esc(p.source_name) + '</a>' : esc(p.source_name)) + '.' : '');
+      fig.hidden = false;
+    };
+    img.alt = p.title + ', a painting by Edwin Lord Weeks';
+    img.src = base + p.file;
+  }
+  next();
+})();
+</script>

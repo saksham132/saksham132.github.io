@@ -1,14 +1,12 @@
 ---
 layout: default
-nav: Research
 ---
 <article class="paper">
   <p class="meta"><a href="{{ '/research/#summaries' | relative_url }}">← Summaries</a></p>
   <h1>{{ page.title }}</h1>
   <p class="meta">
-    {% if page.authors %}{{ page.authors }}{% endif %}{% if page.journal %} · <i>{{ page.journal }}</i>{% endif %}{% if page.year %} ({{ page.year }}){% endif %}
-    {% if page.link %}· <a href="{{ page.link }}">paper</a>{% endif %}
-    <br>{{ page.date | date: "%B %Y" }}
+    {%- if page.authors %}{{ page.authors }}{% endif %}{% if page.journal %} · <i>{{ page.journal }}</i>{% endif %}{% if page.year %} ({{ page.year }}){% endif %}{% if page.link %} · <a href="{{ page.link }}">paper</a>{% endif %}
+    <br>{{ page.date | date: site.date_format }}
   </p>
   {{ content }}
 </article>

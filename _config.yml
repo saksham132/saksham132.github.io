@@ -1,38 +1,44 @@
-title: Saksham Gupta
-tagline: PhD student, Genome Sciences, University of Washington
-description: Personal website of Saksham Gupta — genome editing, RNA biology, and things outside the lab.
+# ---- Site-wide settings. Edit values here; nothing below is hard-coded elsewhere. ----
+title: Saksham Gupta                 # browser tab + top-left brand on inner pages
+name: Saksham Gupta                  # shown on the About me page and in the footer
+role: PhD student at UW              # line under your name on the About me page
+affiliation: Genome Sciences         # linked text after the role
+affiliation_url: https://www.gs.washington.edu/
+email: gsaksham@uw.edu
+headshot: /assets/img/saksham.jpg
+cv: /assets/GuptaSaksham_CV_GS.pdf   # replace this file (same name) when the CV changes
+description: Personal website of Saksham Gupta, PhD student in Genome Sciences at the University of Washington.
+
 url: "https://saksham132.github.io"
 baseurl: ""
 
-email: gsaksham@uw.edu
-github: saksham132
-linkedin: saksham-gupta-392a3a202
-scholar: "https://scholar.google.com/citations?user=BraFtI0AAAAJ&hl=en"
-# orcid: ""        # add your ORCID (e.g. 0000-0000-0000-0000)
-# bluesky: ""
+# Date display: posts keep their exact date, the site shows only this format.
+date_format: "%B %Y"
 
-# Top navigation (edit labels/order here)
-nav:
-  - { title: About me,     url: / }
-  - { title: Research,     url: /research/ }
-  - { title: Off the Bench, url: /off-the-bench/ }
+# "Recent" list on the About me page: which collections to pull from, and how many items.
+recent_from: [papers, songs, photos]
+recent_limit: 6
 
-cv: /assets/GuptaSaksham_CV_GS.pdf   # replace this file (same name) when the CV is final
-
+# ---- Jekyll ----
 markdown: kramdown
-future: true            # so a post dated "today" always shows up
+future: true                         # posts dated today always show up
 
 collections:
-  papers:
+  papers:                            # weekly paper summaries -> _papers/
     output: true
     permalink: /research/papers/:name/
-  songs:
+  songs:                             # guitar videos          -> _songs/
     output: false
-  photos:
+  photos:                            # photo of the week      -> _photos/
     output: false
 
+# Defaults for every item in a collection ("tag" is the label in the Recent list).
 defaults:
   - scope: { path: "", type: papers }
-    values: { layout: paper }
+    values: { layout: paper, tag: Paper, section: /research/ }   # "section" keeps Research highlighted in the nav
+  - scope: { path: "", type: songs }
+    values: { tag: Guitar }
+  - scope: { path: "", type: photos }
+    values: { tag: Photo, feed_url: /off-the-bench/#photography }
 
-exclude: [README.md, SITE_CHECKLIST.md, _templates]
+exclude: [README.md, Gemfile, Gemfile.lock, _templates, scripts]

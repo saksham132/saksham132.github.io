@@ -1,11 +1,4 @@
 <footer class="site"><div class="wrap">
-  <p>
-    <a href="mailto:{{ site.email }}">Email</a>
-    {% if site.github %}<a href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
-    {% if site.linkedin %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>{% endif %}
-    {% if site.scholar and site.scholar != "" %}<a href="{{ site.scholar }}">Google Scholar</a>{% endif %}
-    {% if site.orcid %}<a href="https://orcid.org/{{ site.orcid }}">ORCID</a>{% endif %}
-    {% if site.bluesky %}<a href="{{ site.bluesky }}">Bluesky</a>{% endif %}
-  </p>
-  <p>© {{ 'now' | date: '%Y' }} Saksham Gupta · Built with Jekyll on GitHub Pages</p>
+  <p><a href="mailto:{{ site.email }}">Email</a>{% for l in site.data.links %} <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+  <p>© {{ 'now' | date: '%Y' }} {{ site.name }} · Built with Jekyll on GitHub Pages</p>
 </div></footer>

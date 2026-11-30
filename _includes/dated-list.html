@@ -1,0 +1,6 @@
+{%- comment -%} Usage: include dated-list.html with items=site.data.NAME. Each item needs date and text; title and url are optional. {%- endcomment -%}
+<ul class="dated">
+{%- for e in include.items %}
+  <li><span class="d">{{ e.date }}</span><span>{% if e.title %}<b>{% if e.url %}<a href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}.</b> {% endif %}{{ e.text }}</span></li>
+{%- endfor %}
+</ul>

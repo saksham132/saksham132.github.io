@@ -1,0 +1,19 @@
+# Paintings shown at random on the 404 page. All by Edwin Lord Weeks (1849–1903), public domain.
+# Save each image into assets/img/weeks/ (about 1200px wide, under 300 KB) and add an entry here.
+# Fields: title, file, year (optional), collection (optional museum), source_name (optional: where the image came from) and source (optional: its page URL, which turns source_name into a link).
+- title: A Rajah of Jodhpur
+  source_name: Wikimedia Commons
+  file: rajah-of-jodhpur-1888.jpg
+  year: 1888
+- title: Festival at Fatehpur Sikri
+  source_name: Wikimedia Commons
+  file: festival-at-fatehpur-sikri-1885.jpg
+  year: 1885
+- title: The Barge of the Maharaja of Benares
+  source_name: Wikimedia Commons
+  file: barge-of-the-maharaja-of-benares-1883.jpg
+  year: 1883
+- title: The Golden Temple, Amritsar
+  source_name: Wikimedia Commons
+  file: golden-temple-amritsar-1890.jpg
+  year: 1890

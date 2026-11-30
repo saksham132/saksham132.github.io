@@ -1,0 +1,15 @@
+# Publications and posters on the Research page, newest first.
+# Fields: authors, title, year, venue (optional), pmid (optional), links (optional list of label + url).
+- authors: Rominger MC, O’Brien S, Gupta S, Moorthi S, McSharry M, Kamlapurkar S, Lowe AR, Waldum A, Lo A, Duke F, Wu F, Headley MB, Cromwell E, Glabman R, Koehne A, Berger AH
+  title: Mutant RIT1 cooperates with YAP to drive an EMT-like lung cancer state
+  year: 2025
+  pmid: 41004338
+  links:
+    - { label: PubMed, url: "https://pubmed.ncbi.nlm.nih.gov/41004338/" }
+    - { label: Cell Reports, url: "https://doi.org/10.1016/j.celrep.2025.116185" }
+- authors: Gupta S, Rominger C, Moorthi S, Berger A
+  title: Single-cell profiling of RIT1-mutant tumor model reveals an EMT phenotype
+  year: 2024
+  venue: Poster, Post-baccalaureate Scholar Symposium, Fred Hutch Cancer Center
+  links:
+    - { label: Poster (PDF), url: "https://drive.google.com/file/d/1kj95S84DmUCz1G7IWnuvKhc_eKNQHAik/view?usp=sharing" }

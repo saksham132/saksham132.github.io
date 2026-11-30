@@ -1,0 +1,11 @@
+# Icons on the About me page and links in the footer, in this order.
+# "icon" must be one of: scholar, github, linkedin (see _includes/icon.html to add more).
+- name: Google Scholar
+  url: "https://scholar.google.com/citations?user=BraFtI0AAAAJ&hl=en"
+  icon: scholar
+- name: GitHub
+  url: "https://github.com/saksham132"
+  icon: github
+- name: LinkedIn
+  url: "https://www.linkedin.com/in/saksham-gupta-392a3a202"
+  icon: linkedin

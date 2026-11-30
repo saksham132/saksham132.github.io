@@ -11,12 +11,14 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-  <header class="site{% if page.home %} home{% endif %}"><div class="wrap">
+  <header class="site"><div class="wrap">
     {% unless page.home %}<a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endunless %}
     <nav>
-      {% for item in site.nav %}
-      <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.nav == item.title %} class="active"{% endif %}>{{ item.title }}</a>
-      {% endfor %}
+      {%- comment -%} Every page with a nav_order in its front matter appears here, sorted by that number. {%- endcomment -%}
+      {%- assign nav_pages = site.pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
+      {%- for p in nav_pages %}
+      <a href="{{ p.url | relative_url }}"{% if page.url == p.url or page.section == p.url %} class="active"{% endif %}>{{ p.nav_title | default: p.title }}</a>
+      {%- endfor %}
     </nav>
   </div></header>
   <main><div class="wrap">

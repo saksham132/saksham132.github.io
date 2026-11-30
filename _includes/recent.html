@@ -1,0 +1,16 @@
+{%- comment -%} "Recent" list: newest items across the collections named in _config.yml (recent_from). {%- endcomment -%}
+{%- assign feed = "" | split: "," -%}
+{%- for c in site.recent_from -%}
+  {%- assign feed = feed | concat: site[c] -%}
+{%- endfor -%}
+{%- assign feed = feed | sort: "date" | reverse -%}
+{%- if feed.size > 0 -%}
+<ul class="dated">
+{%- for item in feed limit: site.recent_limit %}
+  {%- assign href = item.youtube | default: item.feed_url | default: item.url %}
+  <li><span class="d">{{ item.date | date: site.date_format }}</span><span><span class="tag">{{ item.tag }}</span>{% if href contains "://" %}<a href="{{ href }}">{% else %}<a href="{{ href | relative_url }}">{% endif %}{{ item.title }}</a></span></li>
+{%- endfor %}
+</ul>
+{%- else -%}
+<p class="empty">Weekly paper summaries, photos and songs will show up here.</p>
+{%- endif -%}

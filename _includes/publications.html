@@ -1,0 +1,6 @@
+{%- comment -%} Usage: include publications.html with items=site.data.publications. {%- endcomment -%}
+<ul>
+{%- for p in include.items %}
+  <li>{{ p.authors }}. <span class="t">{{ p.title }}.</span> ({{ p.year }}){% if p.venue %} {{ p.venue }}{% endif %}{% if p.pmid %} PMID: {{ p.pmid }}{% endif %}{% if p.links %} <span class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</span>{% endif %}</li>
+{%- endfor %}
+</ul>

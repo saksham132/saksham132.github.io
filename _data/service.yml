@@ -1,0 +1,15 @@
+# Teaching and Service list on the Off the Bench page, newest first.
+# Fields: date (any text), title (optional), url (optional, links the title), text (HTML allowed).
+- date: July 2026
+  title: Genome Hackers
+  url: "https://sites.uw.edu/cogsuw/genome-hackers/about-genome-hackers/"
+  text: >-
+    An annual camp that teaches genetics and coding topics to high school students, where I volunteered to give a lecture on phylogeny.
+- date: May 2026
+  title: Sunday Science, Seattle Public Library
+  text: >-
+    A public science outreach event where I engaged with local communities and children, demonstrating small genetics experiments and teaching various topics to get them excited about biosciences.
+- date: 2019–20
+  title: Teaching, IIT Kanpur
+  text: >-
+    Through the <a href="https://www.iitk.ac.in/nss/index.html">National Service Scheme</a> at IIT Kanpur, I coordinated an effort to enroll students in weekly STEM classes in nearby villages. I helped design the curriculum and taught math and science to a class of about 60 students.

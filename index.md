@@ -1,13 +1,14 @@
 ---
 layout: default
 title: About me
+nav_order: 1
 home: true
 ---
 <div class="intro">
-  <img src="{{ '/assets/img/saksham.jpg' | relative_url }}" alt="Saksham Gupta">
+  <img src="{{ site.headshot | relative_url }}" alt="{{ site.name }}">
   <div>
-    <h1>Saksham Gupta</h1>
-    <p class="tagline">PhD student at UW <a href="https://www.gs.washington.edu/">Genome Sciences</a></p>
+    <h1>{{ site.name }}</h1>
+    <p class="tagline">{{ site.role }} <a href="{{ site.affiliation_url }}">{{ site.affiliation }}</a></p>
     <p class="email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     {% include links.html %}
   </div>
@@ -21,18 +22,4 @@ Away from the lab, I’m learning guitar, trying out a new sport, and doing scie
 
 ## Recent
 
-{% assign feed = site.papers | concat: site.songs | concat: site.photos | sort: "date" | reverse %}
-{% if feed.size > 0 %}
-<ul class="recent">
-{% for item in feed limit: 6 %}
-  <li><span class="d">{{ item.date | date: "%B %Y" }}</span>
-  <span>
-  {% if item.collection == "papers" %}<span class="tag">Paper</span><a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-  {% elsif item.collection == "songs" %}<span class="tag">Guitar</span><a href="{{ item.youtube }}">{{ item.title }}</a>
-  {% else %}<span class="tag">Photo</span><a href="{{ '/off-the-bench/#photography' | relative_url }}">{{ item.title }}</a>{% endif %}
-  </span></li>
-{% endfor %}
-</ul>
-{% else %}
-<p class="empty">Weekly paper summaries, photos and songs will show up here.</p>
-{% endif %}
+{% include recent.html %}
