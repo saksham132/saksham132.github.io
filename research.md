@@ -3,28 +3,17 @@ layout: page
 title: Research
 permalink: /research/
 ---
-## Ongoing work in the Shendure Lab
+## Ongoing work
 
-I’m developing ways to make paired prime editing more efficient and to enrich for the cells that carry the edit. The goal is to make large-scale genome engineering, and CRISPR perturbation screens of regulatory sequence, more practical. More details once the work is ready to share.
+I’m developing ways to improve prime editing efficiency and enrich edited cells. The goal is to characterize cis-regulatory elements at scale across many cell-types, and investigate mammalian development.
 
 ## Publications and posters
 
-<div class="pub">
-Rominger MC, O’Brien S, Gupta S, Moorthi S, McSharry M, Kamlapurkar S, Lowe AR, Waldum A, Lo A, Duke F, Wu F, Headley MB, Cromwell E, Glabman R, Koehne A, Berger AH. Mutant RIT1 cooperates with YAP to drive an EMT-like lung cancer state. (2025) PMID: 41004338
-<div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/41004338/">PubMed</a><a href="https://doi.org/10.1016/j.celrep.2025.116185">Cell Reports</a><a href="https://doi.org/10.1101/2024.11.11.623044">bioRxiv</a></div>
-</div>
-
-<div class="pub">
-Gupta S, Rominger C, Moorthi S, Berger A. Single-cell profiling of RIT1-mutant tumor model reveals an EMT phenotype. (2024) Poster, Post-baccalaureate Scholar Symposium, Fred Hutch Cancer Center
-<div class="links"><a href="https://drive.google.com/file/d/1kj95S84DmUCz1G7IWnuvKhc_eKNQHAik/view?usp=sharing">Poster (PDF)</a></div>
-</div>
-
-## Proposal
-
-<div class="pub">
-<b>Genomic reconstruction of immune diversity to guide cheetah conservation.</b> A research proposal on using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs.
-<div class="links"><a href="{{ '/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf' | relative_url }}">PDF</a></div>
-</div>
+<ul>
+  <li>Rominger MC, O’Brien S, Gupta S, Moorthi S, McSharry M, Kamlapurkar S, Lowe AR, Waldum A, Lo A, Duke F, Wu F, Headley MB, Cromwell E, Glabman R, Koehne A, Berger AH. Mutant RIT1 cooperates with YAP to drive an EMT-like lung cancer state. (2025) PMID: 41004338 <span class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/41004338/">PubMed</a> <a href="https://doi.org/10.1016/j.celrep.2025.116185">Cell Reports</a></span></li>
+  <li>Gupta S, Rominger C, Moorthi S, Berger A. Single-cell profiling of RIT1-mutant tumor model reveals an EMT phenotype. (2024) Poster, Post-baccalaureate Scholar Symposium, Fred Hutch Cancer Center <span class="links"><a href="https://drive.google.com/file/d/1kj95S84DmUCz1G7IWnuvKhc_eKNQHAik/view?usp=sharing">Poster (PDF)</a></span></li>
+  <li>I wrote a proposal for cheetah conservation for one of my class projects, titled “Genomic reconstruction of immune diversity to guide cheetah conservation”. It proposes using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs. <span class="links"><a href="{{ '/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf' | relative_url }}">Proposal (PDF)</a></span></li>
+</ul>
 
 ## Summaries {#summaries}
 
