@@ -62,6 +62,8 @@ article.paper .meta{margin-bottom:1.6em}
 /* About me header block */
 .intro{display:flex;gap:28px;align-items:center;margin-bottom:1.6em;background:var(--panel);border-radius:10px;padding:24px 26px}
 .intro img{width:170px;height:auto;border-radius:8px;flex:none;box-shadow:0 2px 8px rgba(24,72,88,.18)}
+/* nudge the text under the blue box a few pixels right so it lines up with the box edge (change 4px to taste) */
+.intro ~ *{margin-left:4px}
 .intro h1{margin:0 0 .15em}
 .intro .tagline{margin:0 0 .35em}
 .intro .email{margin:0 0 .6em}

@@ -8,7 +8,7 @@ nav_order: 3
 
 ## Teaching and Service {#teaching}
 
-I deeply care about widening who gets to do science, and engage with underserved communities to raise awareness about biomedical advances relevant to health and disease prevention.
+I deeply care about widening who gets to do science, and I aspire to continuously engage with underserved communities to share biomedical advances in health and disease prevention.
 
 {% include dated-list.html items=site.data.service %}
 
