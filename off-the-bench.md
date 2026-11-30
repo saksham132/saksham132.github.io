@@ -3,9 +3,9 @@ layout: page
 title: Off the Bench
 permalink: /off-the-bench/
 ---
-<p class="jump"><a href="#teaching">Teaching and service</a> · <a href="#photography">Photography</a> · <a href="#guitar">Guitar</a> · <a href="#misc">Miscellaneous</a></p>
+<p class="jump"><a href="#teaching">Teaching and Service</a> · <a href="#photography">Photography</a> · <a href="#guitar">Guitar</a> · <a href="#misc">Miscellaneous</a></p>
 
-## Teaching and service {#teaching}
+## Teaching and Service {#teaching}
 
 I care about widening who gets to do science, especially for students from communities that are underrepresented in it.
 
@@ -47,6 +47,6 @@ I’m learning guitar and posting a short video of a new song each week.
 
 ## Miscellaneous {#misc}
 
-Puzzles and other odds and ends.
+I like solving puzzles on <a href="https://www.kurchanpuzzles.com/">Kurchan Puzzles</a>, which has interesting puzzles and a new set of about 10 every day.
 
-<p class="empty">Coming soon.</p>
+During my undergrad, I wrote an article about my journey from mechanical engineering to genomics, titled <span class="t">From Gears to Genes – My Unconventional Journey</span>, for the “As We Leave” series in <a href="https://voxiitk.com/as-we-leave-2023-12/">Vox Populi</a>, IIT Kanpur’s student journal. <span class="links"><a href="{{ '/assets/docs/Gupta_From_Gears_to_Genes_Vox_Populi.pdf' | relative_url }}">PDF</a></span>
