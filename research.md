@@ -12,7 +12,7 @@ I’m developing ways to improve prime editing efficiency and enrich edited cell
 
 {% include publications.html items=site.data.publications %}
 
-I wrote a proposal for cheetah conservation for one of my class projects, titled <span class="t">Genomic reconstruction of immune diversity to guide cheetah conservation</span>. It proposes using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs. <span class="links"><a href="{{ '/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf' | relative_url }}">Proposal (PDF)</a></span>
+December 2025 – I wrote a proposal for cheetah conservation for one of my class projects, titled <span class="t">Genomic reconstruction of immune diversity to guide cheetah conservation</span>. It proposes using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs. <span class="links"><a href="{{ '/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf' | relative_url }}">Proposal (PDF)</a></span>
 
 ## Summaries {#summaries}
 

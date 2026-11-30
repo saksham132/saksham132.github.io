@@ -1,6 +1,7 @@
 {%- comment -%} Usage: include publications.html with items=site.data.publications. {%- endcomment -%}
+{%- capture bold_name %}<b>{{ site.cite_name }}</b>{% endcapture -%}
 <ul>
 {%- for p in include.items %}
-  <li>{{ p.authors }}. <span class="t">{{ p.title }}.</span> ({{ p.year }}){% if p.venue %} {{ p.venue }}{% endif %}{% if p.pmid %} PMID: {{ p.pmid }}{% endif %}{% if p.links %} <span class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</span>{% endif %}</li>
+  <li>{{ p.authors | replace: site.cite_name, bold_name }}. <span class="t">{{ p.title }}.</span> ({{ p.year }}){% if p.venue %} {{ p.venue }}{% endif %}{% if p.pmid %} PMID: {{ p.pmid }}{% endif %}{% if p.links %} <span class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</span>{% endif %}</li>
 {%- endfor %}
 </ul>

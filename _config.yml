@@ -5,6 +5,7 @@ role: PhD student at UW              # line under your name on the About me page
 affiliation: Genome Sciences         # linked text after the role
 affiliation_url: https://www.gs.washington.edu/
 email: gsaksham@uw.edu
+cite_name: Gupta S                     # your name as it appears in author lists; shown in bold
 headshot: /assets/img/saksham.jpg
 cv: /assets/GuptaSaksham_CV_GS.pdf   # replace this file (same name) when the CV changes
 description: Personal website of Saksham Gupta, PhD student in Genome Sciences at the University of Washington.
