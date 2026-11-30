@@ -2,17 +2,22 @@
 layout: page
 title: Research
 ---
-## Current research
+## Ongoing work in the Shendure Lab
 
-I’m in the Shendure Lab, working on improving paired prime editing: how efficiently we can insert sequences into the genome, and how to enrich the cells that carry the edit. I’m also interested in RNA biology and in using genome editing to ask functional questions at scale.
-
-*(Placeholder. Edit this paragraph to describe your work the way you would.)*
+I’m developing ways to make paired prime editing more efficient and to enrich for the cells that carry the edit. The goal is to make large-scale genome engineering, and CRISPR perturbation screens of regulatory sequence, more practical. More details once the work is ready to share.
 
 ## Publications
 
 <div class="pub">
 Rominger MC, O’Brien S, Gupta S, Moorthi S, McSharry M, Kamlapurkar S, Lowe AR, Waldum A, Lo A, Duke F, Wu F, Headley MB, Cromwell E, Glabman R, Koehne A, Berger AH. Mutant RIT1 cooperates with YAP to drive an EMT-like lung cancer state. (2025) PMID: 41004338
 <div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/41004338/">PubMed</a><a href="https://doi.org/10.1016/j.celrep.2025.116185">Cell Reports</a><a href="https://doi.org/10.1101/2024.11.11.623044">bioRxiv</a></div>
+</div>
+
+## Proposal
+
+<div class="pub">
+<b>Genomic reconstruction of immune diversity to guide cheetah conservation.</b> A research proposal on using comparative and ancient genomics to recover lost immune (MHC) diversity in cheetahs, and to guide breeding and reintroduction programs.
+<div class="links"><a href="{{ '/assets/docs/Gupta_cheetah_immune_diversity_proposal.pdf' | relative_url }}">PDF</a></div>
 </div>
 
 ## Summaries {#summaries}
