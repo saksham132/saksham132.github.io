@@ -10,9 +10,9 @@ permalink: /off-the-bench/
 I deeply care about widening who gets to do science, and engage with underserved communities to raise awareness about biomedical advances relevant to health and disease prevention.
 
 <ul class="dated">
-  <li><span class="d">July 2026</span><span><b>Genome Hackers</b> (<a href="https://sites.uw.edu/cogsuw/genome-hackers/about-genome-hackers/">link</a>). An annual camp that teaches genetics and coding topics to high school students, where I volunteered to give a lecture on phylogeny.</span></li>
+  <li><span class="d">July 2026</span><span><b><a href="https://sites.uw.edu/cogsuw/genome-hackers/about-genome-hackers/">Genome Hackers</a>.</b> An annual camp that teaches genetics and coding topics to high school students, where I volunteered to give a lecture on phylogeny.</span></li>
   <li><span class="d">May 2026</span><span><b>Sunday Science, Seattle Public Library.</b> A public science outreach event where I engaged with local communities and children, demonstrating small genetics experiments and teaching various topics to get them excited about biosciences.</span></li>
-  <li><span class="d">Aug 2019 – Mar 2020</span><span><b>Rural teaching, IIT Kanpur.</b> Through the <a href="https://www.iitk.ac.in/nss/index.html">National Service Scheme</a> at IIT Kanpur, I coordinated an effort to enroll students in weekly STEM classes in nearby villages. I helped design the curriculum and taught math and science to a class of about 60 students.</span></li>
+  <li><span class="d">2019–20</span><span><b>Teaching, IIT Kanpur.</b> Through the <a href="https://www.iitk.ac.in/nss/index.html">National Service Scheme</a> at IIT Kanpur, I coordinated an effort to enroll students in weekly STEM classes in nearby villages. I helped design the curriculum and taught math and science to a class of about 60 students.</span></li>
 </ul>
 
 ## Photography {#photography}
@@ -50,4 +50,4 @@ I’m learning guitar and posting a short video of a new song each week.
 
 I like solving puzzles on <a href="https://www.kurchanpuzzles.com/">Kurchan Puzzles</a>, which has interesting puzzles and a new set of about 10 every day.
 
-During my undergrad, I wrote an article about my journey from mechanical engineering to genomics, titled <span class="t">From Gears to Genes – My Unconventional Journey</span>, for the “As We Leave” series in <a href="https://voxiitk.com/as-we-leave-2023-12/">Vox Populi</a>, IIT Kanpur’s student journal. <span class="links"><a href="{{ '/assets/docs/Gupta_From_Gears_to_Genes_Vox_Populi.pdf' | relative_url }}">PDF</a></span>
+June 2023 – During my undergrad, I wrote an article about my switch from mechanical engineering to bioscience, titled <span class="t">From Gears to Genes – My Unconventional Journey</span>, for the “As We Leave” series in <a href="https://voxiitk.com/as-we-leave-2023-12/">Vox Populi</a>, IIT Kanpur’s student journal. <span class="links"><a href="{{ '/assets/docs/Gupta_From_Gears_to_Genes_Vox_Populi.pdf' | relative_url }}">PDF</a></span>
