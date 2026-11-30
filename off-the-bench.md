@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Off the Bench
+permalink: /off-the-bench/
 ---
 <p class="jump"><a href="#teaching">Teaching and service</a> · <a href="#photography">Photography</a> · <a href="#guitar">Guitar</a> · <a href="#misc">Miscellaneous</a></p>
 
